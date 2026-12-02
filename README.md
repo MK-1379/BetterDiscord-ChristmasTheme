@@ -56,15 +56,15 @@ Open **User Settings → BetterDiscord → Custom CSS** and paste any of these v
 
 ### Instalación
 
-1. Instalá [BetterDiscord](https://betterdiscord.app).
-2. Descargá [`Navidad.theme.css`](Navidad.theme.css) (abrilo y pulsá **Download raw file**).
+1. Instala [BetterDiscord](https://betterdiscord.app).
+2. Descarga [`Navidad.theme.css`](Navidad.theme.css) (abrilo y pulsá **Download raw file**).
 3. En Discord: **Ajustes de usuario → BetterDiscord → Temas → Abrir carpeta de temas**.
-4. Mové el archivo a esa carpeta y activá **Navidad**.
+4. Mueve el archivo a esa carpeta y activa **Navidad**.
 
 ### Personalización
 
-Pegá las variables de arriba en **BetterDiscord → CSS personalizado** y cambiá los valores. Poné `0` en la opacidad de la nieve o las luces para desactivarlas, o `paused` en `--xmas-animacion` para que todo quede quieto.
+Pega las variables de arriba en **BetterDiscord → CSS personalizado** y cambia los valores. Pon `0` en la opacidad de la nieve o las luces para desactivarlas, o `paused` en `--xmas-animacion` para que todo quede quieto.
 
 ## License
 
-[MIT](LICENSE) © Mario Díaz
+[MIT](LICENSE) © MK-1379
