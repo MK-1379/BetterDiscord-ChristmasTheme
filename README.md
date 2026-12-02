@@ -1,4 +1,4 @@
-# Navidad — BetterDiscord Theme
+# XmasTheme — BetterDiscord Theme
 
 A cozy Christmas theme for Discord: pine-green backgrounds, red and gold accents, falling snow and a string of twinkling lights across the top of the window.
 
@@ -18,10 +18,10 @@ A cozy Christmas theme for Discord: pine-green backgrounds, red and gold accents
 ## Installation
 
 1. Install [BetterDiscord](https://betterdiscord.app).
-2. Download [`Navidad.theme.css`](Navidad.theme.css) (open it and click **Download raw file**).
+2. Download [`XmasTheme.theme.css`](XmasTheme.theme.css) (open it and click **Download raw file**).
 3. In Discord, go to **User Settings → BetterDiscord → Themes → Open Themes Folder**.
 4. Move the file into that folder.
-5. Enable **Navidad** in the themes list.
+5. Enable **XmasTheme** in the themes list.
 
 ## Customization
 
@@ -57,9 +57,9 @@ Open **User Settings → BetterDiscord → Custom CSS** and paste any of these v
 ### Instalación
 
 1. Instala [BetterDiscord](https://betterdiscord.app).
-2. Descarga [`Navidad.theme.css`](Navidad.theme.css) (abrilo y pulsá **Download raw file**).
+2. Descarga [`XmasTheme.theme.css`](XmasTheme.theme.css) (abrelo y pulsa **Download raw file**).
 3. En Discord: **Ajustes de usuario → BetterDiscord → Temas → Abrir carpeta de temas**.
-4. Mueve el archivo a esa carpeta y activa **Navidad**.
+4. Mueve el archivo a esa carpeta y activa **XmasTheme**.
 
 ### Personalización
 
